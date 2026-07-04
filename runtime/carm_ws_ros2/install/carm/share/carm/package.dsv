@@ -1,0 +1,3 @@
+source;share/carm/hook/pythonpath.ps1
+source;share/carm/hook/pythonpath.dsv
+source;share/carm/hook/pythonpath.sh

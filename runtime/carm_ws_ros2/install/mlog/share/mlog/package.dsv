@@ -1,0 +1,11 @@
+source;share/mlog/hook/cmake_prefix_path.ps1
+source;share/mlog/hook/cmake_prefix_path.dsv
+source;share/mlog/hook/cmake_prefix_path.sh
+source;share/mlog/hook/ld_library_path_lib.ps1
+source;share/mlog/hook/ld_library_path_lib.dsv
+source;share/mlog/hook/ld_library_path_lib.sh
+source;share/mlog/local_setup.bash
+source;share/mlog/local_setup.dsv
+source;share/mlog/local_setup.ps1
+source;share/mlog/local_setup.sh
+source;share/mlog/local_setup.zsh

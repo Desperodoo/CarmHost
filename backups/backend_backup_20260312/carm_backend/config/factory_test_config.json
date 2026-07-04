@@ -1,0 +1,106 @@
+{
+  "tests": [
+    {
+      "id": "set_zero_test",
+      "name": "零点设置测试",
+      "executable": "/usr/local/bin/carm_ws_ros2/arm_control_sdk/bin/set_zero_test_exe",
+      "timeout": 300
+    },
+    {
+      "id": "gripper_test",
+      "name": "夹爪测试",
+      "executable": "/usr/local/bin/carm_ws_ros2/arm_control_sdk/bin/gripper_test_exe",
+      "timeout": 300,
+      "standalone": true,
+      "requires_serial": true
+    },
+    {
+      "id": "collision_detection_test",
+      "name": "碰撞检测测试",
+      "executable": "/usr/local/bin/carm_ws_ros2/arm_control_sdk/bin/collision_detection_exe",
+      "timeout": 300
+    },
+    {
+      "id": "repeat_accuracy_test",
+      "name": "重复定位精度测试",
+      "executable": "/usr/local/bin/carm_ws_ros2/arm_control_sdk/bin/repeat_accuracy_exe",
+      "timeout": 600,
+      "requires_serial": true
+    },
+    {
+      "id": "track_test",
+      "name": "跟踪测试",
+      "executable": "/usr/local/bin/carm_ws_ros2/arm_control_sdk/bin/track_test_exe",
+      "timeout": 3600
+    },
+    {
+      "id": "aging_test_exe",
+      "name": "老化测试",
+      "executable": "/usr/local/bin/carm_ws_ros2/arm_control_sdk/bin/aging_test_exe",
+      "timeout": 0,
+      "background": true,
+      "default_param": "8",
+      "params": [
+        {
+          "label": "1分钟",
+          "value": "0.01667"
+        },
+        {
+          "label": "10分钟",
+          "value": "0.1667"
+        },
+        {
+          "label": "30分钟",
+          "value": "0.5"
+        },
+        {
+          "label": "8小时",
+          "value": "8"
+        },
+        {
+          "label": "24小时",
+          "value": "24"
+        },
+        {
+          "label": "48小时",
+          "value": "48"
+        },
+        {
+          "label": "72小时",
+          "value": "72"
+        }
+      ]
+    }
+  ],
+  "error_codes": {
+    "0": "测试通过",
+    "101": "网络连接失败",
+    "102": "机械臂连接失败",
+    "103": "机械臂初始化失败",
+    "104": "机械臂运动失败",
+    "105": "传感器读取失败",
+    "121": "碰撞检测失败",
+    "122": "重复定位精度超差",
+    "123": "跟踪精度超差",
+    "124": "零点设置失败",
+    "125": "老化测试失败",
+    "141": "配置文件错误",
+    "147": "可执行文件不存在",
+    "150": "串口设备未找到",
+    "151": "权限不足",
+    "152": "数据文件缺失",
+    "153": "测试超时",
+    "154": "未知错误"
+  },
+  "ros2": {
+    "enabled": true,
+    "setup_script": "/usr/local/bin/carm_ws_ros2/install/setup.bash"
+  },
+  "paths": {
+    "status_dir": "/home/cvte/fact_accept_data/test_status/",
+    "device_info": "/home/cvte/fact_accept_data/device_info.txt",
+    "repeat_accuracy_results": "/home/cvte/fact_accept_data/repeat_accuracy/",
+    "track_test_data": "/home/cvte/fact_accept_data/track_test/",
+    "test_log_dir": "/home/cvte/fact_accept_data/test_log"
+  }
+}

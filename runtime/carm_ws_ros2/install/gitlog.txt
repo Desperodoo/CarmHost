@@ -1,0 +1,42 @@
+---------
+moma_common
+---------
+
+
+commit b3d0134f83379e50f83a77b44245f968d91b169e
+Merge: 7e01f9d 9a67881
+Author: 王帅 <wangshuai10799@cvte.com>
+Date:   Mon Jan 19 16:47:11 2026 +0800
+
+    Merge branch 'hyj' into 'main'
+    
+    [feature]增加moma git log
+    
+    See merge request cvte_arm/moma_common!16
+
+commit 9a6788161883881e081a4911c253c9dc0f82c987
+Author: huangyujun <huangyujun@cvte.com>
+Date:   Mon Jan 19 11:54:27 2026 +0800
+
+    [feature]增加moma git log
+
+commit 7e01f9d076877284cea7dde586480ca4a8a72798
+Author: shuaiwang <wangshuai10799@cvte.com>
+Date:   Fri Jan 9 18:20:12 2026 +0800
+
+    [feature]添加jenkins编译配置
+
+commit 32d62e4a5057e58cd526f0da83586fb2be4352b6
+Author: shuaiwang <wangshuai10799@cvte.com>
+Date:   Fri Jan 9 18:19:35 2026 +0800
+
+    [feature]添加dpkg打包脚本，架构为当前系统架构
+
+commit 4e550237739711b57b37e4dd009f3ccb0cdf1625
+Author: shuaiwang <wangshuai10799@cvte.com>
+Date:   Tue Jan 6 17:56:43 2026 +0800
+
+    [bugfix]删除glog的查找，直接使用glog.so
+
+
+

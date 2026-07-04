@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.swp
+.DS_Store
+log/
+logs/
+carm_log/
+build/
+.cache/
+.vscode-server/
+*.deb
+*.deb.bk
+*.whl
+*.zip
+nohup.out

@@ -1,0 +1,20 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting setuptools
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/78/fb/6788074dccc5c9826a81b85fd8f15972a6833521892817d091854be56133/setuptools-75.3.3-py3-none-any.whl (1.3 MB)
+  Saved ./setuptools-75.3.3-py3-none-any.whl
+Collecting wheel
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl (72 kB)
+  Saved ./wheel-0.45.1-py3-none-any.whl
+Collecting pybind11
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/cd/8a/37362fc2b949d5f733a8b0f2ff51ba423914cabefe69f1d1b6aab710f5fe/pybind11-3.0.1-py3-none-any.whl (293 kB)
+  Saved ./pybind11-3.0.1-py3-none-any.whl
+Collecting numpy
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/25/6f/2586a50ad72e8dbb1d8381f837008a0321a3516dfd7cb57fc8cf7e4bb06b/numpy-1.24.4-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.0 MB)
+  Saved ./numpy-1.24.4-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+Collecting cmake
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/51/4f/8278a25e101ec1ce2a1a2ca78db61fa683495a14e66a1174fc3d97879802/cmake-4.2.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (29.1 MB)
+  Saved ./cmake-4.2.1-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+Collecting ninja
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/8e/de/6e1cd6b84b412ac1ef327b76f0641aeb5dcc01e9d3f9eee0286d0c34fd93/ninja-1.13.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (177 kB)
+  Saved ./ninja-1.13.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
+Successfully downloaded setuptools wheel pybind11 numpy cmake ninja

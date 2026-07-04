@@ -1,0 +1,15 @@
+[Unit]
+Description="carm backend service"
+After=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/var/www/backend/carm_backend/auto_start.sh
+Restart=always
+RestartSec=20
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

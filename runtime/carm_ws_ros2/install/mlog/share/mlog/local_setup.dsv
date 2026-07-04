@@ -1,0 +1,3 @@
+source;share/mlog/environment/ament_prefix_path.sh
+source;share/mlog/environment/library_path.sh
+source;share/mlog/environment/path.sh

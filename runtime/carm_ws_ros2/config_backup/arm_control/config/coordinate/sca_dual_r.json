@@ -1,0 +1,91 @@
+{
+    "tool": [
+        {
+            "coord": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "right_wrist_roll_link",
+            "type": "flange"
+        },
+        {
+            "coord": [
+                0,
+                0,
+                0.1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "gripper_r",
+            "type": "gripper_base"
+        },
+        {
+            "coord": [
+                0,
+                0,
+                0.1,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "ryhand_r",
+            "type": "ryhand_base"
+        },
+        {
+            "coord": [
+                0,
+                0,
+                0.35999999999999999,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "payload"
+        }
+    ],
+    "user": [
+        {
+            "coord": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "user0"
+        },
+        {
+            "coord": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "user1"
+        },
+        {
+            "coord": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "name": "user2"
+        }
+    ]
+}

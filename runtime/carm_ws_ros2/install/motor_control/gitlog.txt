@@ -1,0 +1,47 @@
+---------
+motor_control
+---------
+
+
+commit b842cc60b0fb4b1b6ab273c4962ff9c7e0da580a
+Merge: 68c768b e065c60
+Author: 糜凯 <mikai@cvte.com>
+Date:   Mon Jan 19 16:56:02 2026 +0800
+
+    Merge branch 'hyj.damiao' into 'arm_dm.release'
+    
+    [bugfix]解决deb报错
+    
+    See merge request cvte_arm/motor_control!23
+
+commit e065c60679b68ef2ed743b1c30633492ff40d0ed
+Author: huangyujun <huangyujun@cvte.com>
+Date:   Mon Jan 19 16:46:48 2026 +0800
+
+    [bugfix]解决deb报错
+
+commit 68c768b0fa16c5000a83ca9b26b9d7de6eac2f3a
+Merge: e4a1119 ec73f5b
+Author: 糜凯 <mikai@cvte.com>
+Date:   Fri Jan 16 09:07:41 2026 +0800
+
+    Merge branch 'hyj.damiao' into 'arm_dm.release'
+    
+    Hyj.damiao
+    
+    See merge request cvte_arm/motor_control!20
+
+commit ec73f5b11a003cb7333969d89be14b227643f847
+Author: 黄宇钧 <huangyujun@cvte.com>
+Date:   Thu Jan 15 18:25:13 2026 +0800
+
+    [feature]默认使用最新的版本
+
+commit b5dda643d96458d1e18907337b55a4670004c796
+Author: shuaiwang <wangshuai10799@cvte.com>
+Date:   Fri Jan 9 19:47:46 2026 +0800
+
+    [feature]添加jenkins编译配置
+
+
+

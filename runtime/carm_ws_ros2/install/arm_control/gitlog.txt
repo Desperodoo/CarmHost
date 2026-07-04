@@ -1,0 +1,42 @@
+---------
+arm_control
+---------
+
+
+commit 97280274b44978b4ee07928d04d65c212f7b7e2f
+Merge: 01fc73b 334c6fb
+Author: 糜凯 <mikai@cvte.com>
+Date:   Tue Feb 3 16:23:10 2026 +0800
+
+    Merge branch 'master.dev' into 'master'
+    
+    Master.dev
+    
+    See merge request cvte_arm/carm_group/arm_control!84
+
+commit 334c6fbadc5e6d14de1d3cfe1de63cbae7065407
+Author: huangyujun <huangyujun@cvte.com>
+Date:   Tue Feb 3 15:40:34 2026 +0800
+
+    [meger]合并1.0.260203版本
+
+commit 82404b2ce884276cb9de9242478fada29cf63493
+Author: liufushen <liufushen@cvte.com>
+Date:   Mon Jan 26 11:29:29 2026 +0000
+
+    [bugfix]修复模组报错控制器不报error问题
+
+commit a94bb43771b87c5f4e70ed3406b7436e71339abd
+Author: huangyujun <huangyujun@cvte.com>
+Date:   Mon Jan 26 16:29:46 2026 +0800
+
+    [bugfix]去除运动学接口打印
+
+commit 56faeca95539b3ecebf8576848d4e8835cbedda4
+Author: huangyujun <huangyujun@cvte.com>
+Date:   Mon Jan 26 14:37:50 2026 +0800
+
+    [bugfix]隐藏调用末端执行器的日志,更改一个跟随夹爪抢占风险
+
+
+

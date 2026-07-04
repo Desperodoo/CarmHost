@@ -1,0 +1,44 @@
+{
+    "basic": {
+        "control_period": 0.002,
+        "task_period": 0.02,
+        "reduce_period": 0.0,
+        "broadcast_rate": 0.02,
+        "log_level": 0, //-1-debug, 0-info, 1-warn, 2-error
+        "per_log_size": 10, //单位：兆M
+        "total_log_size": 1000, //单位：兆M
+        "arm_control_version": "1.0.251204",
+        "protection_voltage": 18.0,
+        "rated_voltage": 23.0
+    },
+    "arms": [
+        {
+            "name": "A3_DM_C",
+            "model": "A3_DM_C",
+            "coordinate": "A3_DM_C",
+            "dof": 6
+        }
+    ]
+    // "arms": [
+    //     {
+    //         "name": "A3_AC_A",
+    //         "model": "A3_AC_A",
+    //         "coordinate": "A3_AC_A",
+    //         "dof": 6
+    //     }
+    // ]
+    // "arms": [
+    //     {
+    //         "name": "sca_dual_l",
+    //         "model": "sca_dual",
+    //         "coordinate": "sca_dual_l",
+    //         "dof": 7
+    //     },
+    //     {
+    //         "name": "sca_dual_r",
+    //         "model": "sca_dual",
+    //         "coordinate": "sca_dual_r",
+    //         "dof": 7
+    //     }
+    // ]
+}

@@ -1,0 +1,32 @@
+{
+    "gripper_base": 
+    {
+        "kinematics":{
+            "dof": 1,
+            "gripper_radius": 0.022,
+            "gripper_link": 0.032,
+            "bias_theta": -0.63863,
+            "bias_distance": -0.023,
+            "global_limit": [0, 0.1]
+        },
+        "motor_limit":{
+            "dof": 1,
+            "mode": 4,
+            "pos_lower": [-12.5],
+            "pos_upper": [12.5], // rad
+            "vel": [3.14159],   // rad/s
+            "tau": [10.0]   // Nm
+        }
+    },
+    "ryhand_base":
+    {
+        "motor_limit":{
+            "dof": 6,
+            "mode": 1,
+            "pos_lower":[0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+            "pos_upper":[2.2689, 0.7854, 1.4835, 1.4835, 1.4835, 1.4835], // rad
+            "vel":[5.0, 5.0, 5.0, 5.0, 5.0, 5.0],   // 行程/s
+            "tau":[3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0] // mA
+        }
+    }
+}

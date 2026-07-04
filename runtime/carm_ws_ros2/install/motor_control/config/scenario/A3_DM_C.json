@@ -1,0 +1,87 @@
+{
+    "group": [
+        {
+            "group0": {
+                "dof": 6,
+                "eeffector": "ep_gripper" // none, ep_gripper(Electric Parallel Gripper, 电动平行夹抓), ev_gripper(Electric Vacuum Gripper, 电动吸盘夹具) 
+            }
+        }
+    ],
+    "group0": {
+        "axis": [
+            {
+                "node_id": 1,
+                "default_mode": "p",
+                "type": "rotary",
+                "ratio": 1.0,
+                "servo": "DMG6248",
+                "mit_kp": 80,
+                "mit_kd": 10,
+                "pv_vel": 100.0,
+                "pf_vel": 100.0
+            },
+            {
+                "node_id": 2,
+                "default_mode": "p",
+                "type": "rotary",
+                "ratio": 1.0,
+                "servo": "DMG6248",
+                "mit_kp": 80,
+                "mit_kd": 10,
+                "pv_vel": 100.0,
+                "pf_vel": 100.0
+            },
+            {
+                "node_id": 3,
+                "default_mode": "p",
+                "type": "rotary",
+                "ratio": 1.0,
+                "servo": "DM4340",
+                "mit_kp": 50,
+                "mit_kd": 1,
+                "pv_vel": 100.0,
+                "pf_vel": 100.0
+            },
+            {
+                "node_id": 4,
+                "default_mode": "p",
+                "type": "rotary",
+                "ratio": 1.0,
+                "servo": "DM4340",
+                "mit_kp": 50,
+                "mit_kd": 1,
+                "pv_vel": 100.0,
+                "pf_vel": 100.0
+            },
+            {
+                "node_id": 5,
+                "default_mode": "p",
+                "type": "rotary",
+                "ratio": 1.0,
+                "servo": "DM4340",
+                "mit_kp": 50,
+                "mit_kd": 1,
+                "pv_vel": 100.0,
+                "pf_vel": 100.0
+            },
+            {
+                "node_id": 6,
+                "default_mode": "p",
+                "type": "rotary",
+                "ratio": 1.0,
+                "servo": "DM4340",
+                "mit_kp": 50,
+                "mit_kd": 1,
+                "pv_vel": 100.0,
+                "pf_vel": 100.0
+            }
+        ],
+        "ep_gripper": {
+            "node_id": 7,
+            "ratio": 1.0,
+            "ratio_I_Nm": 1000,  // (0-Max_tau) -> (0-10000) I_des = ratio_I_Nm * Nm
+            "default_mode": "PF",
+            "pv_vel_limit": 10000   // 0-10000 (0~100rad/s)速度限制
+        }
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "group": [
+        {
+            "axis": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+            ]
+        }
+    ],
+    "axis": [
+        {
+            "node_id": 1,
+            "default_mode": "p",
+            "type": "rotary",
+            "ratio": 1.0,
+            "servo": "DM8009",
+            "mit_kp": 30,
+            "mit_kd": 0.3,
+            "pv_vel": 100.0,
+            "pf_vel": 100.0
+        },
+        {
+            "node_id": 2,
+            "default_mode": "p",
+            "type": "rotary",
+            "ratio": 1.0,
+            "servo": "DM8009",
+            "mit_kp": 30,
+            "mit_kd": 0.3,
+            "pv_vel": 100.0,
+            "pf_vel": 100.0
+        },
+        {
+            "node_id": 3,
+            "default_mode": "p",
+            "type": "rotary",
+            "ratio": 1.0,
+            "servo": "DM4340",
+            "mit_kp": 30,
+            "mit_kd": 0.3,
+            "pv_vel": 100.0,
+            "pf_vel": 100.0
+        },
+        {
+            "node_id": 4,
+            "default_mode": "p",
+            "type": "rotary",
+            "ratio": 1.0,
+            "servo": "DM4340",
+            "mit_kp": 30,
+            "mit_kd": 0.3,
+            "pv_vel": 100.0,
+            "pf_vel": 100.0
+        },
+        {
+            "node_id": 5,
+            "default_mode": "p",
+            "type": "rotary",
+            "ratio": 1.0,
+            "servo": "DM4340",
+            "mit_kp": 30,
+            "mit_kd": 0.3,
+            "pv_vel": 100.0,
+            "pf_vel": 100.0
+        },
+        {
+            "node_id": 6,
+            "default_mode": "p",
+            "type": "rotary",
+            "ratio": 1.0,
+            "servo": "DM4340",
+            "mit_kp": 30,
+            "mit_kd": 0.3,
+            "pv_vel": 100.0,
+            "pf_vel": 100.0
+        }
+    ]
+}

@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="000_urdf_v01_asm(7).SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0706335131304443 -2.14907836988586E-05 -0.0549697234910378"
+        rpy="0 0 0" />
+      <mass
+        value="8.91210110742141" />
+      <inertia
+        ixx="0.203168959584798"
+        ixy="-3.6625117204989E-07"
+        ixz="-1.83771166296377E-06"
+        iyy="0.177021473016905"
+        iyz="-5.02044957436935E-07"
+        izz="0.0306359295257168" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="J1-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="0.00127951129981896 0.0527936428154706 9.34324633174444E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.968057709984789" />
+      <inertia
+        ixx="0.00107194135438002"
+        ixy="3.06379180292585E-05"
+        ixz="8.66615403948879E-07"
+        iyy="0.000776296668195971"
+        iyz="-1.11795303783127E-07"
+        izz="0.000792880587956725" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J1-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J1-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J1-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0.2255 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="J1-LEFT_Link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-2.53"
+      upper="2.53"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J2-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="0.00239879562468127 -4.20815335954727E-05 -0.107646543482654"
+        rpy="0 0 0" />
+      <mass
+        value="1.19367366463286" />
+      <inertia
+        ixx="0.000710399274704232"
+        ixy="-2.59186036500142E-07"
+        ixz="-6.68736560687279E-05"
+        iyy="0.000697229849482232"
+        iyz="3.59722908582481E-07"
+        izz="0.00105842660493278" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J2-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J2-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J2-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0.056 0"
+      rpy="0 0 0" />
+    <parent
+      link="J1-LEFT_Link" />
+    <child
+      link="J2-LEFT_Link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.17"
+      upper="2.53"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J3-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="5.4822162943724E-06 0.00129549150202851 -0.0929617352830454"
+        rpy="0 0 0" />
+      <mass
+        value="1.04070139630348" />
+      <inertia
+        ixx="0.000982678548846314"
+        ixy="9.48846589594637E-07"
+        ixz="-7.88798058770615E-08"
+        iyy="0.00122757283794231"
+        iyz="8.46580099724294E-05"
+        izz="0.000825952813148668" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J3-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J3-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J3-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.1476"
+      rpy="0 0 0" />
+    <parent
+      link="J2-LEFT_Link" />
+    <child
+      link="J3-LEFT_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.53"
+      upper="2.53"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J4-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="0.00022078 0.0064866 -0.072661"
+        rpy="0 0 0" />
+      <mass
+        value="0.43499" />
+      <inertia
+        ixx="0.00022677"
+        ixy="-4.9517E-08"
+        ixz="-1.0263E-06"
+        iyy="0.00022323"
+        iyz="-2.2617E-05"
+        izz="0.00017898" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J4-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J4-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J4-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.1024"
+      rpy="0 0 0" />
+    <parent
+      link="J3-LEFT_Link" />
+    <child
+      link="J4-LEFT_Link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J5-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="0.000238748520696372 0.000246977705063545 -0.0404426515867365"
+        rpy="0 0 0" />
+      <mass
+        value="0.398415507000379" />
+      <inertia
+        ixx="0.000177997647299866"
+        ixy="1.01395076358867E-06"
+        ixz="-5.11097138553354E-08"
+        iyy="0.00016468236554784"
+        iyz="-8.37762998079064E-06"
+        izz="0.000165394705439221" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J5-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J5-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J5-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.1113"
+      rpy="0 0 0" />
+    <parent
+      link="J4-LEFT_Link" />
+    <child
+      link="J5-LEFT_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.36"
+      upper="2.36"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J6-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="-0.00120689293193209 0.00207351692310331 -0.0528562065767407"
+        rpy="0 0 0" />
+      <mass
+        value="0.383081477427337" />
+      <inertia
+        ixx="0.000171294520957475"
+        ixy="4.49962589078527E-06"
+        ixz="6.2686898502434E-06"
+        iyy="0.000178675278000888"
+        iyz="-1.05177563059723E-05"
+        izz="0.000162802544584321" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J6-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J6-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J6-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.044"
+      rpy="0 0 0" />
+    <parent
+      link="J5-LEFT_Link" />
+    <child
+      link="J6-LEFT_Link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.22"
+      upper="1.22"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J7-LEFT_Link">
+    <inertial>
+      <origin
+        xyz="0.0153672480519924 9.44477698018309E-05 -0.0252021139191813"
+        rpy="0 0 0" />
+      <mass
+        value="0.0916151065941496" />
+      <inertia
+        ixx="4.12268449847426E-05"
+        ixy="-7.7474565306124E-08"
+        ixz="-1.24388245312619E-05"
+        iyy="4.61462990053112E-05"
+        iyz="2.46305261665909E-08"
+        izz="3.47406342017148E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J7-LEFT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J7-LEFT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J7-LEFT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.055"
+      rpy="0 0 -0.00034232" />
+    <parent
+      link="J6-LEFT_Link" />
+    <child
+      link="J7-LEFT_Link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J1-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="0.00120154612508519 -0.0528488183576644 5.56225114343445E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.965962228080397" />
+      <inertia
+        ixx="0.0010719322682373"
+        ixy="-3.06379398519343E-05"
+        ixz="-8.65765629756437E-07"
+        iyy="0.000776244209206664"
+        iyz="-1.1204093365881E-07"
+        izz="0.000792828129266967" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J1-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J1-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J1-RIGHT"
+    type="revolute">
+    <origin
+      xyz="0 -0.2255 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="J1-RIGHT_Link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-2.53"
+      upper="2.53"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J2-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="0.00239879562497619 -4.20815333767588E-05 -0.107646543482786"
+        rpy="0 0 0" />
+      <mass
+        value="1.19367366463667" />
+      <inertia
+        ixx="0.00071039927469178"
+        ixy="-2.59186031095694E-07"
+        ixz="-6.68736560740067E-05"
+        iyy="0.0006972298494797"
+        iyz="3.59722905824017E-07"
+        izz="0.00105842660493287" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J2-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J2-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J2-RIGHT"
+    type="revolute">
+    <origin
+      xyz="0 -0.056 0"
+      rpy="0 0 0" />
+    <parent
+      link="J1-RIGHT_Link" />
+    <child
+      link="J2-RIGHT_Link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-2.53"
+      upper="0.17"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J3-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="-2.8552E-05 -0.0012952 -0.092962"
+        rpy="0 0 0" />
+      <mass
+        value="1.0407" />
+      <inertia
+        ixx="0.00098279"
+        ixy="5.3089E-06"
+        ixz="-1.4288E-06"
+        iyy="0.0012275"
+        iyz="-8.4646E-05"
+        izz="0.00082595" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J3-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J3-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J3-RIGHT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.1476"
+      rpy="0 0 0" />
+    <parent
+      link="J2-RIGHT_Link" />
+    <child
+      link="J3-RIGHT_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.53"
+      upper="2.53"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J4-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="-0.00033602 -0.0064814 -0.072661"
+        rpy="0 0 0" />
+      <mass
+        value="0.43499" />
+      <inertia
+        ixx="0.00022677"
+        ixy="-1.1271E-07"
+        ixz="1.4291E-06"
+        iyy="0.00022323"
+        iyz="2.2596E-05"
+        izz="0.00017898" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J4-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J4-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J4-RIGHT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.1024"
+      rpy="0 0 0" />
+    <parent
+      link="J3-RIGHT_Link" />
+    <child
+      link="J4-RIGHT_Link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J5-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="-0.000243109073196607 -0.000242686536142844 -0.0404426516945503"
+        rpy="0 0 0" />
+      <mass
+        value="0.398415505331035" />
+      <inertia
+        ixx="0.000178029533800428"
+        ixy="7.76212876976013E-07"
+        ixz="2.00299837026894E-07"
+        iyy="0.000164650479134791"
+        iyz="8.37539028549842E-06"
+        izz="0.000165394705129599" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J5-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J5-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J5-RIGHT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.1113"
+      rpy="0 0 0" />
+    <parent
+      link="J4-RIGHT_Link" />
+    <child
+      link="J5-RIGHT_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.36"
+      upper="2.36"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J6-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="0.00120777597960051 -0.00207310320214249 -0.0528562026069869"
+        rpy="0 0 0" />
+      <mass
+        value="0.383081474490879" />
+      <inertia
+        ixx="0.000171291481235427"
+        ixy="4.49706296090307E-06"
+        ixz="-6.27226245829963E-06"
+        iyy="0.000178678356444809"
+        iyz="1.05156248768696E-05"
+        izz="0.000162802502602995" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J6-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J6-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J6-RIGHT"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.044"
+      rpy="0 0 -0.018152" />
+    <parent
+      link="J5-RIGHT_Link" />
+    <child
+      link="J6-RIGHT_Link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.22"
+      upper="1.22"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="J7-RIGHT_Link">
+    <inertial>
+      <origin
+        xyz="0.012429071917944 -0.000320013680138231 -0.0252020743170671"
+        rpy="0 0 0" />
+      <mass
+        value="0.0916151065949466" />
+      <inertia
+        ixx="4.12255722095716E-05"
+        ixy="1.18130672186195E-08"
+        ixz="1.2436349470057E-05"
+        iyy="4.61474920344089E-05"
+        iyz="-2.50367068059495E-07"
+        izz="3.47407139486513E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J7-RIGHT_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://000_urdf_v01_asm(7).SLDASM/meshes/J7-RIGHT_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="J7-RIGHT"
+    type="revolute">
+    <origin
+      xyz="-0.0278 0 -0.055"
+      rpy="0 0 0.018152" />
+    <parent
+      link="J6-RIGHT_Link" />
+    <child
+      link="J7-RIGHT_Link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>

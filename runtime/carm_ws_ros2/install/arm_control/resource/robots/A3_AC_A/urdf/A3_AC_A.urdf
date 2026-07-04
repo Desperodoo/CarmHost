@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.5.1-0-g916b5db  Build Version: 1.5.7152.31018
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="A3_AC_A">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00328176633225118 -3.9210559960292E-06 0.0464973060359055"
+        rpy="0 0 0" />
+      <mass
+        value="1.55945028885041" />
+      <inertia
+        ixx="0.00144228616228103"
+        ixy="1.1715132160342E-07"
+        ixz="1.24018588968395E-05"
+        iyy="0.00136751973366698"
+        iyz="-4.51372845055136E-07"
+        izz="0.00221400263945948" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="5.17148944146343E-05 0.00373777671215766 -0.0110703453808079"
+        rpy="0 0 0" />
+      <mass
+        value="1.29620838960985" />
+      <inertia
+        ixx="0.000881315065204352"
+        ixy="1.11152590594141E-06"
+        ixz="8.20778227683513E-07"
+        iyy="0.00124606438571217"
+        iyz="2.19886430900766E-07"
+        izz="0.000941193437820683" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.158"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.8798"
+      upper="2.8798"
+      effort="100"
+      velocity="6.28" />
+  </joint>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="0.15514369487235 -0.00107510015420499 0.000601282469162851"
+        rpy="0 0 0" />
+      <mass
+        value="0.805652932274772" />
+      <inertia
+        ixx="0.000327190761492886"
+        ixy="2.02065904870988E-05"
+        ixz="2.47707880614982E-07"
+        iyy="0.00394621482597288"
+        iyz="-2.86473032514338E-07"
+        izz="0.0039814430475843" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="1.5708 0 -3.1416" />
+    <parent
+      link="link1" />
+    <child
+      link="link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="3.1416"
+      effort="100"
+      velocity="6.28" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="0.0373458814181163 0.0182263517578803 0.00142475759124921"
+        rpy="0 0 0" />
+      <mass
+        value="0.878075639138415" />
+      <inertia
+        ixx="0.000351337731329239"
+        ixy="-5.70831184760416E-05"
+        ixz="-9.09144754579479E-08"
+        iyy="0.000357589020315268"
+        iyz="4.60329866368638E-07"
+        izz="0.000426352777385105" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3"
+    type="revolute">
+    <origin
+      xyz="0.35 0 0"
+      rpy="0 0 1.5708" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1416"
+      upper="0"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="-4.98375128775153E-05 -0.000989785136244383 -0.0409412957802316"
+        rpy="0 0 0" />
+      <mass
+        value="0.586551152299151" />
+      <inertia
+        ixx="0.000567386243222554"
+        ixy="2.54655120640181E-07"
+        ixz="-9.11089034721803E-07"
+        iyy="0.000588769657549558"
+        iyz="-1.09473433132712E-05"
+        izz="0.000178565415582787" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint4"
+    type="revolute">
+    <origin
+      xyz="0.079 0.245 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.7925"
+      upper="2.7925"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="2.00944331239794E-05 0.0596503095850416 0.00421441611292559"
+        rpy="0 0 0" />
+      <mass
+        value="0.417266498785615" />
+      <inertia
+        ixx="0.000170140076218548"
+        ixy="1.51587946522965E-07"
+        ixz="-7.11971829550955E-08"
+        iyy="0.000153861219448649"
+        iyz="1.40727972120828E-05"
+        izz="0.000160336856458386" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="1.5708 0 0" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="20"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="-0.00011605062410569 7.6199766138715E-05 -0.00475057297679315"
+        rpy="0 0 0" />
+      <mass
+        value="0.0365688977809416" />
+      <inertia
+        ixx="4.83300235580706E-06"
+        ixy="-3.97777076474195E-10"
+        ixz="-1.73664362058571E-08"
+        iyy="4.97192823630572E-06"
+        iyz="-2.16185394732431E-09"
+        izz="9.27371401897787E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint6"
+    type="revolute">
+    <origin
+      xyz="0 0.105 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.7925"
+      upper="2.7925"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="gripper_base">
+    <inertial>
+      <origin
+        xyz="4.89593580243485E-06 -2.79261660692539E-05 0.0336306034256955"
+        rpy="0 0 0" />
+      <mass
+        value="0.537306336668519" />
+      <inertia
+        ixx="0.00025506262513351"
+        ixy="-8.16301234165744E-07"
+        ixz="1.87273262843196E-09"
+        iyy="0.000136093891983897"
+        iyz="-1.28240035983322E-07"
+        izz="0.000331950713285236" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/gripper_base.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/gripper_base.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint6_to_gripper_base"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link6" />
+    <child
+      link="gripper_base" />
+  </joint>
+  <link
+    name="gripper_right">
+    <inertial>
+      <origin
+        xyz="-0.00119999830259251 -0.0068017764750606 -0.00828189774110881"
+        rpy="0 0 0" />
+      <mass
+        value="0.0836748962697291" />
+      <inertia
+        ixx="1.28447236902658E-05"
+        ixy="-1.31586539542703E-12"
+        ixz="2.51060291849457E-13"
+        iyy="9.36611746344693E-06"
+        iyz="9.98513535366314E-07"
+        izz="1.82593554269922E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/gripper_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/gripper_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint7"
+    type="prismatic">
+    <origin
+      xyz="0.0012 -0.0217 0.081"
+      rpy="1.5708 0 0" />
+    <parent
+      link="gripper_base" />
+    <child
+      link="gripper_right" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0.037"
+      effort="27"
+      velocity="10" />
+  </joint>
+  <link
+    name="gripper_left">
+    <inertial>
+      <origin
+        xyz="0.00120000169738422 -0.00680177647501988 -0.0082818977411101"
+        rpy="0 0 0" />
+      <mass
+        value="0.0836748962697291" />
+      <inertia
+        ixx="1.28447236902712E-05"
+        ixy="-1.31587760368984E-12"
+        ixz="2.51061322210124E-13"
+        iyy="9.36611746344158E-06"
+        iyz="9.98513535358944E-07"
+        izz="1.82593554269922E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/gripper_left.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://A3_AC_A/meshes/gripper_left.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint8"
+    type="prismatic">
+    <origin
+      xyz="0.0012 0.0217 0.081"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="gripper_base" />
+    <child
+      link="gripper_left" />
+    <axis
+      xyz="0 0 1" />
+    <mimic joint="joint7" multiplier="1" offset="0" />
+    <limit
+      lower="0"
+      upper="0.037"
+      effort="27"
+      velocity="10" />
+  </joint>
+</robot>

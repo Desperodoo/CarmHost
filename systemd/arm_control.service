@@ -1,0 +1,18 @@
+[Unit]
+Description="arm control service"
+Wants=ethercat.service
+After=network.target ethercat.service
+
+[Service]
+Type=simple
+Environment="carm_user=cvte"
+User=root
+Group=root
+ExecStart=/usr/local/bin/start_controller.bash
+ExecStopPost=/bin/sleep 5
+Restart=always
+RestartSec=20
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target
